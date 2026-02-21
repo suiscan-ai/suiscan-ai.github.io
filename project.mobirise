@@ -1,0 +1,147 @@
+{
+  "settings": {
+    "name": "suiscan-ai",
+    "currentPage": "index.html",
+    "theme": {
+      "name": "startm5",
+      "title": "StartM5",
+      "titlePreset": "StartM5",
+      "styling": {
+        "primaryColor": "#9fe870",
+        "secondaryColor": "#ffd7ef",
+        "successColor": "#3a341c",
+        "infoColor": "#320707",
+        "warningColor": "#a0e2e1",
+        "dangerColor": "#ffea64",
+        "mainFont": "Inter Tight",
+        "display1Font": "Inter Tight",
+        "display1Size": 5,
+        "display2Font": "Inter Tight",
+        "display2Size": 4,
+        "display5Font": "Inter Tight",
+        "display5Size": 2,
+        "display7Font": "Inter Tight",
+        "display7Size": 1.4,
+        "display4Font": "Inter Tight",
+        "display4Size": 1.4,
+        "isRoundedImages": true,
+        "isRoundedButtons": true,
+        "isLargeButtons": true,
+        "isGhostButtonBorder": true,
+        "underlinedLinks": false,
+        "isAnimatedOnScroll": false,
+        "isScrollToTopButton": false
+      }
+    },
+    "path": "@PROJECT_PATH@",
+    "versionFirst": "6.1.12",
+    "siteFonts": [],
+    "favicon": "@PROJECT_PATH@/assets/images/suiscan-favicorn.png",
+    "robotsSwitcher": true,
+    "robotsText": "User-agent: *\nDisallow: /cgi-bin\nSitemap: https://suiscan-ai.github.io/sitemap.xml/",
+    "sitemapSwitcher": true,
+    "siteUrl": "https://suiscan-ai.github.io/",
+    "sitemapSwitcherAuto": "on",
+    "mbrsiteDomain": "dd0uauvxaj",
+    "imageResize": false,
+    "usedWebp": false,
+    "cookiesAlert": false,
+    "gdpr": false,
+    "uniqCompNum": 2,
+    "versionPublish": "6.1.12"
+  },
+  "pages": {
+    "index.html": {
+      "settings": {
+        "main": true,
+        "title": "Suiscan - Sui Explorer | Home",
+        "meta_descr": "Suiscan is a groundbreaking diagnostic tool that revolutionizes healthcare with non-invasive, real-time health monitoring.",
+        "header_custom": "",
+        "footer_custom": "",
+        "html_before": ""
+      },
+      "components": [
+        {
+          "alias": false,
+          "_styles": {
+            "background-color": "@bgColor",
+            "padding-top": "(@paddingTop * 15px)",
+            "padding-bottom": "(@paddingBottom * 15px)",
+            "img": {
+              "object-fit": "contain",
+              "border-radius": "0 !important"
+            }
+          },
+          "_name": "image04",
+          "_sourceTheme": "startm5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"image03\" group=\"Image & Video\">\n    <mbr-parameters>\n        <header>Size</header>\n        <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <header>Show/Hide</header>\n        <input type=\"checkbox\" title=\"Caption\" name=\"showText\">\n        <header>Background</header>\n        <input type=\"color\" title=\"Color\" name=\"bgColor\" value=\"#ffffff\">\n    </mbr-parameters>\n\n    <div class=\"image-block m-auto\">\n        <a href=\"https://suiscan.xyz/\"><img src=\"@PROJECT_PATH@/assets/images/suiscan.png\" alt=\"suiscan\"></a>\n        <div mbr-if=\"showText\">\n            <p class=\"mbr-text mt-4 pb-4 align-center mbr-fonts-style\" mbr-theme-style=\"display-7\" data-app-selector=\".mbr-text\">\n                Unlock your true path!\n            </p>\n        </div>\n    </div>\n</section>",
+          "_cid": "vbRbvLZ0cy",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {},
+          "_anchor": "image04-0"
+        },
+        {
+          "alias": false,
+          "_styles": {
+            "& when not (@fullScreen)": {
+              "padding-top": "(@paddingTop * 1rem)",
+              "padding-bottom": "(@paddingBottom * 1rem)"
+            },
+            "& when (@bg-type = \"color\")": {
+              "background-color": "@bg-value"
+            },
+            "& when (@bg-type = \"image\")": {
+              "background-image": "url(@bg-value)"
+            },
+            ".mbr-fallback-image.disabled": {
+              "display": "none"
+            },
+            ".mbr-fallback-image": {
+              "display": "block",
+              "background-size": "cover",
+              "background-position": "center center",
+              "width": "100%",
+              "height": "100%",
+              "position": "absolute",
+              "top": "0",
+              "& when (@bg-type = 'video')": {
+                "background-image": "url(@fallBackImage)"
+              }
+            },
+            ".card-wrapper": {
+              "background": "@wrapBgColor",
+              "@media (max-width: 767px)": {
+                "padding": "2rem 1.5rem"
+              },
+              "@media (min-width: 768px) and (max-width: 991px)": {
+                "padding": "2.25rem"
+              },
+              "@media (min-width: 992px)": {
+                "padding": "4rem"
+              }
+            },
+            ".mbr-text, .mbr-section-btn": {
+              "color": "#000000",
+              "text-align": "left"
+            },
+            ".card-title, .card-box": {
+              "text-align": "left",
+              "color": "#000000"
+            }
+          },
+          "_name": "article07",
+          "_sourceTheme": "startm5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"article07\" group=\"Article\" data-bg-video=\"{{bg.type == 'video' && bg.value.url}}\" mbr-class=\"{\n    'mbr-fullscreen': fullScreen,\n    'mbr-parallax-background': bg.parallax}\">\n  <mbr-parameters>\n    <header>Size</header>\n    <input type=\"checkbox\" title=\"Full Screen\" name=\"fullScreen\">\n    <input type=\"checkbox\" title=\"Full Width\" name=\"fullWidth\">\n    <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" step=\"1\" value=\"5\">\n    <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" step=\"1\" value=\"5\">\n    <input type=\"range\" inline title=\"Content Width\" name=\"contentWidth\" min=\"8\" max=\"12\" step=\"1\" value=\"10\">\n    <header>Show/Hide</header>\n    <input type=\"checkbox\" title=\"Title\" name=\"showTitle\" checked>\n    <input type=\"checkbox\" title=\"Subtitle\" name=\"showSubtitle\" checked>\n    <input type=\"checkbox\" title=\"Text\" name=\"showText\" checked>\n    <input type=\"checkbox\" title=\"Buttons\" name=\"showButtons\">\n    <input type=\"color\" title=\"Wrap Bg\" name=\"wrapBgColor\" value=\"#ffffff\">\n    <header>Background</header>\n    <fieldset type=\"background\" name=\"bg\" parallax>\n      <input type=\"image\" title=\"Image\" value=\"../_images/background1.jpg\" parallax>\n      <input type=\"color\" title=\"Color\" value=\"#edefeb\" selected>\n      <input type=\"video\" title=\"Video\" value=\"https://vimeo.com/428046504\">\n    </fieldset>\n    <header condition=\"bg.type === 'video'\">Fallback Image</header>\n    <input type=\"image\" title=\"Fallback Image\" value=\"../_images/background1.jpg\" name=\"fallBackImage\" condition=\"bg.type === 'video'\">\n    <input type=\"checkbox\" title=\"Overlay\" name=\"overlay\" condition=\"bg.type !== 'color'\" checked>\n    <input type=\"color\" title=\"Overlay Color\" name=\"overlayColor\" value=\"#ffffff\" condition=\"overlay && bg.type !== 'color'\">\n    <input type=\"range\" inline title=\"Opacity\" name=\"overlayOpacity\" min=\"0\" max=\"1\" step=\"0.1\" value=\"0.3\" condition=\"overlay && bg.type !== 'color'\">\n  </mbr-parameters>\n\n  <div class=\"mbr-fallback-image disabled\" mbr-if=\"bg.type == 'video'\"></div>\n  <div class=\"mbr-overlay\" mbr-if=\"overlay && bg.type!== 'color'\" mbr-style=\"{'opacity': overlayOpacity, 'background-color': overlayColor}\"></div>\n  <div mbr-class=\"{'container': !fullWidth, 'container-fluid': fullWidth}\">\n    <div class=\"row justify-content-center\">\n      <div class=\"card col-md-12 col-lg-{{contentWidth}}\">\n        <div class=\"card-wrapper\">\n          <h3 class=\"card-title mbr-fonts-style mbr-white mt-3 mb-4\" mbr-theme-style=\"display-2\" mbr-if=\"showTitle\" data-app-selector=\".card-title, .card-box\">\n            <b><a href=\"https://suiscan.xyz/\" class=\"text-primary\">Suiscan </a>- Sui Explorer | Home</b></h3>\n          <div class=\"row card-box align-left\">\n            <div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\"><b><a href=\"https://suiscan.xyz/\" class=\"text-primary\">Suiscan</a>: A Revolutionary Step Forward in Healthcare Technology</b></h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\">The field of healthcare has witnessed tremendous advancements in the last few decades. From robotic surgeries to AI-assisted diagnostics, the integration of technology into medical practice has transformed patient care and medical research. One of the most exciting developments in this domain is the advent of the Suiscan, a state-of-the-art diagnostic tool that is revolutionizing how we approach medical screenings, especially for early detection of diseases such as cancer, cardiovascular issues, and metabolic disorders.<br><br><b>What is <a href=\"https://suiscan.xyz/\" class=\"text-primary\">Suiscan </a>?<br></b><a href=\"https://suiscan.xyz/\" class=\"text-primary\">Suiscan </a>is an innovative health screening device designed to provide quick, non-invasive, and accurate diagnostics. The device uses advanced bio-sensing technology, coupled with machine learning and artificial intelligence algorithms, to analyze various health parameters. By collecting and analyzing data from the body, Suiscan helps medical professionals detect diseases or conditions at their earliest stages, often before symptoms even appear.<br><br>What sets Suiscan apart from other diagnostic tools is its versatility and ease of use. It can be employed for routine health checkups, preventative care, and even home-based monitoring. The tool is designed to work seamlessly with a wide range of patients, from healthy individuals seeking a routine checkup to those with chronic conditions who require ongoing monitoring.<br><br><b>How Does <a href=\"https://suiscan.xyz/\" class=\"text-primary\">Suiscan </a>Work?</b><br>The Suiscan device utilizes a combination of sensors that detect various biological markers in the body. These sensors typically measure things like:<br><br><b>1. Heart Rate Variability (HRV):</b> <a href=\"https://suiscan.xyz/\" class=\"text-primary\">Suiscan </a>can monitor HRV, which is a key indicator of cardiovascular health and autonomic nervous system function. Abnormal HRV can be a precursor to heart disease or even sudden cardiac events.<br><br><b>2. Blood Oxygen Levels:</b> By measuring oxygen saturation (<b>SpO2</b>) levels, Suiscan can detect respiratory issues like sleep apnea or the onset of respiratory infections, such as <b>COVID-19</b> or pneumonia.<br><br><b>3. Electrocardiogram (ECG):</b> The device can generate a detailed ECG that helps detect arrhythmias or abnormal heart rhythms.<br><br><b>4. Blood Glucose and Insulin Sensitivity:</b> Using non-invasive methods, Suiscan can estimate blood glucose levels, which helps in early diagnosis of diabetes and metabolic syndrome.<br><br><b>5. Skin Temperature and Sweat Gland Activity:</b> Changes in skin temperature and sweat can indicate inflammatory responses or the onset of fever, often tied to infections or immune system disorders.<br><br>What makes Suiscan truly remarkable is its ability to collect and process these data points in real time. The device then uses an integrated AI system to analyze the data and cross-reference it with a massive database of medical conditions, identifying potential risks and suggesting early interventions.<br><br><b>Key Features of <a href=\"https://suiscan.xyz/\" class=\"text-primary\">Suiscan</a></b><br><b>1. Non-invasive and Painless:</b> Unlike traditional diagnostic methods that require blood draws, biopsies, or other invasive techniques, <a href=\"https://suiscan.xyz/\" class=\"text-primary\">Suiscan </a>offers a non-invasive approach that is simple and quick. The device uses sensors placed on the skin or near the body, making the process comfortable and pain-free.<br><br><b>2. Real-Time Data Processing:</b> One of the standout features of <a href=\"https://suiscan.xyz/\" class=\"text-primary\">Suiscan </a>is its ability to process and analyze data in real time. This enables doctors and healthcare providers to immediately assess a patient's health status and take prompt action if necessary.<br><br><b>3. Accuracy and Precision:</b> Thanks to machine learning algorithms and data-driven insights, <a href=\"https://suiscan.xyz/\" class=\"text-primary\">Suiscan </a>is highly accurate. The AI system continuously learns from a vast pool of medical data, improving its diagnostic capabilities over time. This precision allows for earlier detection of conditions that may be missed using conventional methods.<br><br><b>4. Ease of Use:</b> <a href=\"https://suiscan.xyz/\" class=\"text-primary\">Suiscan </a>is designed for both medical professionals and consumers alike. Its user-friendly interface and portability make it accessible for healthcare providers in hospitals, clinics, and even for home use. The device can be easily operated with minimal training, reducing the potential for user error.<br><br><b>5. Integration with Medical Records:</b> Suiscan can be integrated with electronic health records (EHR) systems, allowing for seamless data sharing between the device and other medical platforms. This ensures that patients' health information is always up-to-date and easily accessible to their healthcare providers.<br><br><b>6. Long-Term Monitoring:</b> <a href=\"https://suiscan.xyz/\" class=\"text-primary\">Suiscan </a>isn’t just for single-use screenings. It’s ideal for long-term health monitoring, especially for patients with chronic conditions like diabetes, hypertension, and heart disease. Regular data collection can help track a patient's health over time and provide valuable insights for ongoing care.<br><br><b>Applications of Suiscan</b><br>The versatility of Suiscan allows it to be used in a variety of healthcare settings:<br><br><b>1. Preventive Healthcare :-</b><br>For healthy individuals, <a href=\"https://suiscan.xyz/\" class=\"text-primary\">Suiscan </a>serves as an invaluable tool for preventive healthcare. Regular screenings using Suiscan can detect early signs of diseases such as heart disease, cancer, and diabetes, even before symptoms appear. By catching conditions at an early stage, treatment options are often more effective, and the prognosis is significantly improved.<br><b><br>2. Chronic Disease Management :-</b><br>For patients with chronic conditions, Suiscan offers continuous monitoring that can help manage the disease more effectively. Whether it’s heart disease, diabetes, or hypertension, Suiscan allows healthcare providers to track patients' health metrics in real time and adjust their treatment plans accordingly.<br><br><b>3. Emergency Response :-</b><br><a href=\"https://suiscan.xyz/\" class=\"text-primary\">Suiscan </a>can also be used in emergency situations, such as in ambulances or emergency rooms, to quickly assess a patient's health status. This real-time data collection can be crucial for making informed decisions in high-pressure environments.<br><br><b>4. Home-Based Healthcare :-<br></b>For patients who have difficulty accessing healthcare facilities, Suiscan enables home-based monitoring. It empowers individuals to track their health from the comfort of their homes, reducing the need for frequent visits to the doctor. This is particularly useful for the elderly, individuals with mobility issues, or those living in remote areas.<br><br><b>5. Corporate Health Programs :-</b><br>Organizations are increasingly investing in employee wellness programs. Suiscan can be used as part of corporate health initiatives to monitor employees’ health and identify potential risks early. This proactive approach can lead to healthier workplaces and reduce absenteeism due to illness.<br><br><b>Suiscan’s Impact on the Healthcare Industry</b><br>The introduction of Suiscan could have a transformative impact on healthcare by enabling earlier detection and more personalized care. Its use of AI and machine learning to analyze health data allows for predictive modeling, meaning healthcare providers can anticipate and prevent conditions before they manifest.<br><br>Moreover, Suiscan's non-invasive nature makes it more accessible, reducing the barriers to medical testing for people who might otherwise avoid or delay screenings. By expanding the reach of early diagnostics, Suiscan has the potential to reduce the burden on healthcare systems by lowering the number of late-stage diagnoses and expensive treatments.<br><br>In addition, its real-time capabilities can improve collaboration between healthcare providers, leading to better-coordinated care. With the integration of electronic health records, the information collected by Suiscan is automatically shared with medical teams, allowing for faster, more accurate decision-making.<br><br><b>The Future of <a href=\"https://suiscan.xyz/\" class=\"text-primary\">Suiscan</a><br></b>While <a href=\"https://suiscan.xyz/\" class=\"text-primary\">Suiscan </a>is already an innovative tool, it is expected to evolve further with advancements in technology. Future versions of Suiscan could include more sophisticated sensors, more advanced AI algorithms, and even greater integration with wearable devices. The ultimate goal is to make Suiscan a comprehensive health monitoring system that can offer a complete picture of an individual’s health.<br><br>Additionally, as the device becomes more widely adopted, it may play a crucial role in global health initiatives, especially in low-resource settings where access to traditional healthcare may be limited. Suiscan’s affordability and ease of use make it an ideal solution for regions in need of accessible diagnostic tools.<br><br><b>Conclusion</b><br><a href=\"https://suiscan.xyz/\" class=\"text-primary\">Suiscan </a>represents a major step forward in the field of medical diagnostics, offering a non-invasive, accurate, and real-time method for health screening. With its ability to detect a wide range of conditions, from cardiovascular issues to metabolic disorders, it holds immense promise for both preventive and ongoing care. <br><br>As the device continues to evolve and gain wider adoption, it has the potential to improve health outcomes globally, reduce healthcare costs, and revolutionize the way we approach patient care.</p>\n              </div>\n            </div>\n            \n            \n            \n          </div>\n          <div mbr-buttons mbr-theme-style=\"display-7\" class=\"mbr-section-btn\" mbr-if=\"showButtons\" data-toolbar=\"-mbrBtnMove\">\n            <a class=\"btn btn-primary\" href=\"https://mobiri.se\" data-app-placeholder=\"Type Text\">Start Now</a>\n          </div>\n        </div>\n      </div>\n    </div>\n  </div>\n</section>",
+          "_cid": "vbRbwFqF3a",
+          "_anchor": "article07-1",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {}
+        }
+      ]
+    }
+  }
+}
